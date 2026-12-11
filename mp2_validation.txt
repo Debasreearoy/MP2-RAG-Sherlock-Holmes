@@ -1,0 +1,54 @@
+MP2 VALIDATION RESULTS
+
+Command executed:
+python mp2_rag.py validate
+
+PREDEFINED QUESTIONS
+
+python mp2_rag.py validate
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 1/5
+      Latency: 2638ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 2/6
+      Latency: 2333ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_red_headed_league_bank_robbery
+      Q: How did John Clay use the Red-Headed League to plan the bank robbery, and what clues allowed Holmes to discover the scheme?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 1/6
+      Latency: 3571ms
+
+  ✓ q4_speckled_band_roy_lott_plan
+      Q: Why did Doctor Roylott target Julia and Helen, and how did the unusual features of Julia's bedroom help him carry out his plan?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 1/7
+      Latency: 2737ms
+
+  ✓ q5_scandal_in_bohemia_irene_adler
+      Q: How did Sherlock Holmes discover where Irene Adler kept the photograph, and how did she ultimately outsmart him?
+      Cited: 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 0/8
+      Latency: 3186ms
+
+  Source-match: 3/3
+
+Note: All five questions retrieved the expected source story.
+ However, the facts-matched scores show that some generated answers did not include all the expected details.
