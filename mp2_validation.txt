@@ -13,15 +13,15 @@ python mp2_rag.py validate
       Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
       Cited: 01_red_headed_league.txt
       Expected: 01_red_headed_league.txt
-      Facts matched: 1/5
-      Latency: 2638ms
+      Facts matched: 2/5
+      Latency: 2546ms
 
   ✓ q2_speckled_band_murder_weapon
       Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
       Cited: 02_speckled_band.txt
       Expected: 02_speckled_band.txt
       Facts matched: 2/6
-      Latency: 2333ms
+      Latency: 2070ms
 
   Source-match: 2/2
 
@@ -32,21 +32,21 @@ python mp2_rag.py validate
       Cited: 01_red_headed_league.txt
       Expected: 01_red_headed_league.txt
       Facts matched: 1/6
-      Latency: 3571ms
+      Latency: 2650ms
 
   ✓ q4_speckled_band_roy_lott_plan
       Q: Why did Doctor Roylott target Julia and Helen, and how did the unusual features of Julia's bedroom help him carry out his plan?
       Cited: 02_speckled_band.txt
       Expected: 02_speckled_band.txt
       Facts matched: 1/7
-      Latency: 2737ms
+      Latency: 2122ms
 
   ✓ q5_scandal_in_bohemia_irene_adler
       Q: How did Sherlock Holmes discover where Irene Adler kept the photograph, and how did she ultimately outsmart him?
       Cited: 05_scandal_in_bohemia.txt
       Expected: 05_scandal_in_bohemia.txt
       Facts matched: 0/8
-      Latency: 3186ms
+      Latency: 2318ms
 
   Source-match: 3/3
 
